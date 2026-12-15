@@ -6,3 +6,4 @@ pydantic
 wikipedia
 langgraph
 langchain-community
+streamlit
